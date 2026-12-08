@@ -3,6 +3,12 @@
 // --- Existing blogPosts manifest ---
 const blogPosts = [
   {
+    title: "I Built a Claude Skill That Writes My Monthly Work Review",
+    date: "2026-12-08",
+    slug: "monthly-accomplishments.md",
+    excerpt: "Every year I try to remember what I did 11 months ago. So I built a free Claude skill that writes my monthly work review from my tickets and commits."
+  },
+  {
     title: "From Resume to RAG: How I Built a Knowledge Base for My AI Chatbot",
     date: "2026-05-06",
     slug: "ai-chatbot-rag-upgrade.md",
