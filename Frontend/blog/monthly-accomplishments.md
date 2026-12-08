@@ -32,7 +32,7 @@ The result is a Markdown file, one per month, such as `2026-11.md`. It can also 
 
 ## How to get it
 
-The skill is free and open source: https://github.com/brentjayingram/monthly-accomplishments
+The skill is free and open source: [github.com/brentjayingram/monthly-accomplishments](https://github.com/brentjayingram/monthly-accomplishments)
 
 1. Clone or download the repo.
 2. Put the folder in your Claude Code skills folder. On Windows this is `%USERPROFILE%\.claude\skills\monthly-accomplishments`. On macOS and Linux it is `~/.claude/skills/monthly-accomplishments`.
