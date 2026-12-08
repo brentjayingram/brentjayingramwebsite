@@ -24,3 +24,6 @@ jobs:
 
       - name: Sync website files to S3
         run: aws s3 sync Frontend/ s3://${{ secrets.BUCKET_NAME }} --delete --exclude 'blogimages/*'
+
+      - name: Clear CloudFront cache
+        run: aws cloudfront create-invalidation --distribution-id E313S9WZ0S204J --paths "/*"
